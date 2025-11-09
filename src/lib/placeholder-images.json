@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "The Adventures of Tom Sawyer",
+      "imageUrl": "https://images.unsplash.com/photo-1534289907116-888fe70c4806?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvbGQlMjBib29rfGVufDB8fHx8MTc2MjU1MzQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old book"
+    },
+    {
+      "id": "2",
+      "description": "Moby Dick",
+      "imageUrl": "https://images.unsplash.com/photo-1754416189419-fb673d49ecb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aGFsZSUyMGRyYXdpbmd8ZW58MHx8fHwxNzYyNjYyNDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "whale drawing"
+    },
+    {
+      "id": "3",
+      "description": "The Great Gatsby",
+      "imageUrl": "https://images.unsplash.com/photo-1584448062042-bf847d8ae0ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcnQlMjBkZWNvfGVufDB8fHx8MTc2MjU4NTkwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art deco"
+    },
+    {
+      "id": "4",
+      "description": "Maple Leaf Rag sheet music",
+      "imageUrl": "https://images.unsplash.com/photo-1717699841849-98dcc1c6184a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaGVldCUyMG11c2ljfGVufDB8fHx8MTc2MjY2MjQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sheet music"
+    },
+    {
+      "id": "5",
+      "description": "The Entertainer sheet music",
+      "imageUrl": "https://images.unsplash.com/photo-1670255022693-37f1be72bfcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaWFubyUyMG11c2ljfGVufDB8fHx8MTc2MjYzMDQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "piano music"
+    },
+    {
+      "id": "6",
+      "description": "Beethoven's 5th Symphony audio",
+      "imageUrl": "https://images.unsplash.com/photo-1519412666065-94acb3f8838f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvcmNoZXN0cmF8ZW58MHx8fHwxNzYyNjYyNDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orchestra"
+    },
+    {
+      "id": "7",
+      "description": "Gettysburg Address audio",
+      "imageUrl": "https://images.unsplash.com/photo-1672626281486-84e5b1a7c479?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvbGQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI1NzgzNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old portrait"
+    },
+    {
+      "id": "8",
+      "description": "The Gold Rush movie",
+      "imageUrl": "https://images.unsplash.com/photo-1663586680264-ce9367c8979b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaWxlbnQlMjBmaWxtfGVufDB8fHx8MTc2MjYwMDcxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silent film"
+    },
+    {
+      "id": "9",
+      "description": "A Trip to the Moon movie",
+      "imageUrl": "https://images.unsplash.com/photo-1689819210447-f5c9d9e914d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwbW9vbnxlbnwwfHx8fDE3NjI2NjI0MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage moon"
+    },
+    {
+      "id": "10",
+      "description": "Frankenstein",
+      "imageUrl": "https://images.unsplash.com/photo-1559833656-6c2256504176?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb3RoaWMlMjBjYXN0bGV8ZW58MHx8fHwxNzYyNjYyNDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gothic castle"
+    },
+    {
+      "id": "11",
+      "description": "Pride and Prejudice",
+      "imageUrl": "https://images.unsplash.com/photo-1641565351838-e68792525f58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWdlbmN5JTIwZHJlc3N8ZW58MHx8fHwxNzYyNjYyNDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "regency dress"
+    },
+    {
+      "id": "12",
+      "description": "The War of the Worlds audio book",
+      "imageUrl": "https://images.unsplash.com/photo-1568918745743-40b4aa95d8e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0cmlwb2QlMjBhbGllbnxlbnwwfHx8fDE3NjI2NjI0MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tripod alien"
+    }
+  ]
 }
