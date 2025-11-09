@@ -46,7 +46,7 @@ export default function Home({
             <div className="flex items-center gap-2">
               <Logo />
               <h1 className="text-2xl font-headline text-sidebar-primary">
-                Liberty Archive
+                My Personal Library
               </h1>
             </div>
           </SidebarHeader>

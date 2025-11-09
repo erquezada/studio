@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Liberty Archive",
+  title: "My Personal Library",
   description: "A digital library for US public domain content.",
 };
 

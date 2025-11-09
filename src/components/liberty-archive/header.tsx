@@ -10,7 +10,7 @@ export function Header({ children }: { children?: React.ReactNode }) {
       <Link href="/" className="flex items-center gap-2">
         <Logo className="text-primary" />
         <span className="font-headline text-xl font-semibold text-foreground">
-          Liberty Archive
+          My Personal Library
         </span>
       </Link>
       <div className="ml-auto">{children}</div>

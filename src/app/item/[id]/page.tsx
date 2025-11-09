@@ -67,7 +67,7 @@ export default function ItemPage({ params }: { params: { id: string } }) {
         <Button variant="ghost" asChild>
           <Link href="/">
             <ArrowLeft className="mr-2 h-4 w-4" />
-            Back to Archive
+            Back to Library
           </Link>
         </Button>
       </header>

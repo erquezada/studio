@@ -82,7 +82,7 @@ export function UploadDialog() {
         <DialogHeader>
           <DialogTitle>Upload New Content</DialogTitle>
           <DialogDescription>
-            Fill out the form below to add a new item to the archive.
+            Fill out the form below to add a new item to the library.
           </DialogDescription>
         </DialogHeader>
         <Form {...form}>
