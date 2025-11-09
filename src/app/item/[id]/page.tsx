@@ -13,8 +13,6 @@ import {
 import { ArrowLeft, Download, Eye, PlayCircle } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { AiSuggestions } from "@/components/liberty-archive/ai-suggestions";
-import { Suspense } from "react";
 
 export async function generateStaticParams() {
   return allContent.map((item) => ({
@@ -119,17 +117,6 @@ export default function ItemPage({ params }: { params: { id: string } }) {
               </div>
             </div>
           </div>
-        </div>
-
-        <Separator className="my-12" />
-
-        <div>
-          <h2 className="font-headline text-3xl font-semibold text-center mb-6">
-            Suggested For You
-          </h2>
-          <Suspense fallback={<div className="text-center">Loading suggestions...</div>}>
-            <AiSuggestions currentContentId={item.id} />
-          </Suspense>
         </div>
       </main>
     </div>
