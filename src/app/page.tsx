@@ -12,6 +12,7 @@ import { Logo } from '@/components/liberty-archive/logo';
 import { FilterSidebar } from '@/components/liberty-archive/filter-sidebar';
 import { ContentGrid } from '@/components/liberty-archive/content-grid';
 import { Header } from '@/components/liberty-archive/header';
+import { UploadDialog } from '@/components/liberty-archive/upload-dialog';
 
 export default function Home({
   searchParams,
@@ -56,7 +57,9 @@ export default function Home({
           </SidebarContent>
         </Sidebar>
         <SidebarInset>
-          <Header />
+          <Header>
+            <UploadDialog />
+          </Header>
           <main className="p-4 sm:p-6 lg:p-8">
             <ContentGrid items={filteredContent} />
           </main>
